@@ -1,6 +1,6 @@
 We've put together some resources to help you navigate the course, if you need an intro or refresher to:
 
-* R
+* [R](wiki/R-related-resources)
 * Version Control (Git + GitHub)
 * GitHub Classroom
 * [Slack](wiki/slack)
