@@ -1,1 +1,8 @@
-Welcome to the QMSS-GR5069_Spring2019 wiki!
+We've put together some resources to help you navigate the course, if you need an intro or refresher to:
+
+* R
+* Version Control (Git + GitHub)
+* GitHub Classroom
+* [Slack](/slack)
+
+This is a living document, so - by all means - send us additional resources that you've found useful. 
