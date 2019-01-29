@@ -3,6 +3,6 @@ We've put together some resources to help you navigate the course, if you need a
 * R
 * Version Control (Git + GitHub)
 * GitHub Classroom
-* [Slack](/slack)
+* [Slack](wiki/slack)
 
 This is a living document, so - by all means - send us additional resources that you've found useful. 
