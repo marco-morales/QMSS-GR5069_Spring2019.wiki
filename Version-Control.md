@@ -7,15 +7,10 @@ Git and GitHub have done a great job of putting together and facilitating resour
 
 #GitHub 
 
-
-
-
 * [GitHub Help](https://help.github.com/) is a great place to start at the source
-
-* [Try Git](https://www.codeschool.com/courses/try-git) a hands-on tutorial put together by CodeSchool and GitHub
+* [GitHub Learning Lab](https://lab.github.com) hands-on tutorials put together by GitHub
 * the GitHub YouTube channel [GitHub training series](https://www.youtube.com/GitHub)
 * [Git Cheatsheets](https://services.github.com/on-demand/resources/cheatsheets/) put together by the GitHub team
 
 
-It's also quite simple to integrate GitHub with [RStudio](https://www.rstudio.com/), you can read more in [Chapter 13](http://r-pkgs.had.co.nz/git.html)
-of _R Packages_. Check out also - from the folks at [RStudio](https://www.rstudio.com/) - [Happy Git and GitHub for the useR](http://happygitwithr.com/).
+It's also quite simple to integrate Git and GitHub with [RStudio](https://www.rstudio.com/), you can read more in [Chapter 13](http://r-pkgs.had.co.nz/git.html) of _R Packages_. Check out also - from the folks at [RStudio](https://www.rstudio.com/) - [Happy Git and GitHub for the useR](http://happygitwithr.com/).
