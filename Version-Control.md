@@ -3,6 +3,7 @@ Git and GitHub have done a great job of putting together and facilitating resour
 # Git 
 
 * [git - the simple guide](http://rogerdudler.github.io/git-guide/) which is a perfect intro to Git
+* [visualizing Git](http://git-school.github.io/visualizing-git/) to help you visualize what happens at each step of using Git
 * [Git Pro book](https://git-scm.com/book/en/v2) if you're getting really serious about Git
 
 #GitHub 
