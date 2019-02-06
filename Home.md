@@ -1,7 +1,3 @@
-We've put together some resources to help you navigate the course, if you need an intro or refresher to:
+## QMSS GR5069 wiki
 
-* [R](wiki/R-related-resources)
-* [Version Control (Git + GitHub)](wiki/Version-Control)
-* [Slack](wiki/slack)
-
-This is a living document, so - by all means - send us additional resources that you've found useful. 
+We've put together some reference materials and resources to help you navigate what we'll be covering in the course. This is a living document, so - by all means - send us additional resources that you've found useful. 
