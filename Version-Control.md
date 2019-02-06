@@ -21,6 +21,8 @@ Although it's probably best to start with the command line, once you're comforta
 * [Atom Flight Manual](https://flight-manual.atom.io) if you want to learn more about other packages that will make it easier to code in your language of choice
 * [a quick video overview of Atom](https://www.youtube.com/watch?v=U5POoGSrtGg)
 
-## integration with RStudio
+## Integration with RStudio
 
-It's also quite simple to integrate Git and GitHub with [RStudio](https://www.rstudio.com/), you can read more in [Chapter 13](http://r-pkgs.had.co.nz/git.html) of _R Packages_. Check out also - from the folks at [RStudio](https://www.rstudio.com/) - [Happy Git and GitHub for the useR](http://happygitwithr.com/).
+It's also quite simple to integrate Git and GitHub with [RStudio](https://www.rstudio.com/), you can read more in 
+* [Chapter 13](http://r-pkgs.had.co.nz/git.html) of [R Packages](http://r-pkgs.had.co.nz/git.html)
+* [Happy Git and GitHub for the useR](http://happygitwithr.com/) from the folks at [RStudio](https://www.rstudio.com/).
