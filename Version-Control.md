@@ -6,7 +6,7 @@ Git and GitHub have done a great job of putting together and facilitating resour
 * [visualizing Git](http://git-school.github.io/visualizing-git/) to help you visualize what happens at each step of using Git
 * [Git Pro book](https://git-scm.com/book/en/v2) if you're getting really serious about Git
 
-#GitHub 
+# GitHub 
 
 * [GitHub Help](https://help.github.com/) is a great place to start at the source
 * [GitHub Learning Lab](https://lab.github.com) hands-on tutorials put together by GitHub
